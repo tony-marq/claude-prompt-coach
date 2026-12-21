@@ -1,0 +1,9 @@
+{
+  "name": "prompt-coach",
+  "version": "1.0.0",
+  "description": "On every prompt you type, Claude first shows the prompt rewritten with Jun's 14 habits for working with AI agents, asks only for context it cannot find itself, then works from the rewritten prompt.",
+  "author": {
+    "name": "tony-marq",
+    "url": "https://github.com/tony-marq"
+  }
+}

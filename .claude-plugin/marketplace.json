@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-prompt-coach",
+  "description": "Prompt coach hook for Claude Code.",
+  "owner": {
+    "name": "tony-marq"
+  },
+  "plugins": [
+    {
+      "name": "prompt-coach",
+      "description": "Rewrites every typed prompt the way Jun works with AI agents, shows it first, asks only for missing context, then works from it.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
