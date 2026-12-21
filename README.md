@@ -38,7 +38,7 @@ claude plugin marketplace add tony-marq/claude-prompt-coach
 claude plugin install prompt-coach@claude-prompt-coach
 ```
 
-설치 후 새 세션부터 적용됩니다. 비공개 repo이므로 GitHub 인증이 필요합니다(`gh auth login` 후 `gh auth setup-git`).
+설치 후 새 세션부터 적용됩니다.
 
 같은 hook을 `~/.claude/settings.json`에 직접 등록해 쓰고 있었다면, 두 번 실행되지 않도록 그 항목을 지워 주세요.
 
